@@ -163,8 +163,8 @@ claude --print "列出所有 skill"
 ```bash
 # 中国大陆
 python scripts/paipan_engine.py \
-  --date 1996-08-28 --time 09:30 \
-  --city 芜湖 --gender F --pretty
+  --date 1990-01-15 --time 14:30 \
+  --city 上海 --gender F --pretty
 
 # 海外（必须 --true-solar-time + 出生地时区）
 python scripts/paipan_engine.py \

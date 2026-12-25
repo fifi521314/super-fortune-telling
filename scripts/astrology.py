@@ -424,10 +424,10 @@ def calculate_astrology(year, month, day, hour, minute, lat, lon, timezone_name)
 
 
 if __name__ == "__main__":
-    # 自测试：Case 001
-    print("Case 001 · 1996-08-28 09:30 F 芜湖")
+    # 自测试：虚构示例盘
+    print("示例盘 · 1990-01-15 14:30 上海")
     print("=" * 60)
-    result = calculate_astrology(1996, 8, 28, 9, 30, 31.3526, 118.4331, "Asia/Shanghai")
+    result = calculate_astrology(1990, 1, 15, 14, 30, 31.2304, 121.4737, "Asia/Shanghai")
 
     print("\n行星：")
     for name, p in result["planets"].items():

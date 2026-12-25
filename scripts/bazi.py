@@ -414,10 +414,10 @@ def find_days_to_jieqi(day_obj, birth_dt, forward):
 
 
 if __name__ == "__main__":
-    # 自测试：Case 001
+    # 自测试：虚构示例盘
     print("=" * 50)
-    print("Case 001 自测")
+    print("示例盘自测")
     print("=" * 50)
-    result = calculate_bazi(1996, 8, 28, 9, 30, "F", longitude=118.4331, timezone="Asia/Shanghai")
+    result = calculate_bazi(1990, 1, 15, 14, 30, "F", longitude=121.4737, timezone="Asia/Shanghai")
     import json
     print(json.dumps(result, ensure_ascii=False, indent=2))

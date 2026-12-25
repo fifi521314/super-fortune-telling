@@ -18,8 +18,8 @@
 **方式 A · 内置城市**：
 ```bash
 python scripts/paipan_engine.py \
-  --date 1996-08-28 --time 09:30 \
-  --city 芜湖 \
+  --date 1990-01-15 --time 14:30 \
+  --city 上海 \
   --gender F \
   --pretty
 ```
@@ -27,8 +27,8 @@ python scripts/paipan_engine.py \
 **方式 B · 手动指定经纬度时区**：
 ```bash
 python scripts/paipan_engine.py \
-  --date 1996-08-28 --time 09:30 \
-  --lat 31.3526 --lon 118.4331 --tz Asia/Shanghai \
+  --date 1990-01-15 --time 14:30 \
+  --lat 31.2304 --lon 121.4737 --tz Asia/Shanghai \
   --gender F
 ```
 
@@ -187,7 +187,7 @@ python scripts/paipan_engine.py \
 **公式来源**：NOAA 标准近似（精度 ±1 分钟，满足命理需求）。
 
 **验证案例**：
-- 1996-02-15 13:08 上海
+- 2 月中旬 13:08 上海（日期已隐去）
   - 未修正：时柱"丁未"（13:08 在未时）
   - 修正后：时差方程 -14.57 分钟 + 经度修正 +5.89 分钟 = -8.68 分钟 → 真太阳时 12:59:19 → 时柱"**丙午**"
   - 时柱跨时辰 ✓ 时差方程在边界案例真实改变判定

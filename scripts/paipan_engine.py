@@ -3,8 +3,8 @@
 paipan_engine.py · 八字 + 占星双轨排盘引擎 CLI
 
 Usage:
-  python paipan_engine.py --date 1996-08-28 --time 09:30 --city 芜湖 --gender F
-  python paipan_engine.py --date 1996-08-28 --time 09:30 --lat 31.35 --lon 118.43 --tz Asia/Shanghai --gender F [--true-solar-time]
+  python paipan_engine.py --date 1990-01-15 --time 14:30 --city 上海 --gender F
+  python paipan_engine.py --date 1990-01-15 --time 14:30 --lat 31.23 --lon 121.47 --tz Asia/Shanghai --gender F [--true-solar-time]
 
 Output: JSON 到 stdout
 """
